@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .sketch-border {
+    border: 2px solid #2a2a2a;
+    border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+  }
+}
+
+body {
+  background-image: radial-gradient(#d1ccc0 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-color: #fdfbf7;
+  color: #2a2a2a;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+canvas {
+  touch-action: none;
+}
